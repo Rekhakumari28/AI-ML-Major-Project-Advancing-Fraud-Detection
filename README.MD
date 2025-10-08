@@ -156,7 +156,7 @@ Age, Transaction_Amount, Account_Balance
 
 
 **Rekha Kumari Bheel**  
-📍 B.Tech IT, Govt. Women Engineering College,Ajmer
+📍 B.Tech IT, Govt. Women Engineering College,Ajmer     
 🔗[LinkedIn Profile](https://www.linkedin.com/in/rekha-gunarat-7b9459279/)  
 📧 rekha.kumari1928@gmail.com
 
